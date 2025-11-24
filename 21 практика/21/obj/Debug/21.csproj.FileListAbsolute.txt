@@ -1,0 +1,7 @@
+C:\Users\admin\Documents\УП по программированию\21 практика\21\bin\Debug\21.exe.config
+C:\Users\admin\Documents\УП по программированию\21 практика\21\bin\Debug\21.exe
+C:\Users\admin\Documents\УП по программированию\21 практика\21\bin\Debug\21.pdb
+C:\Users\admin\Documents\УП по программированию\21 практика\21\obj\Debug\21.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\УП по программированию\21 практика\21\obj\Debug\21.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\УП по программированию\21 практика\21\obj\Debug\21.exe
+C:\Users\admin\Documents\УП по программированию\21 практика\21\obj\Debug\21.pdb

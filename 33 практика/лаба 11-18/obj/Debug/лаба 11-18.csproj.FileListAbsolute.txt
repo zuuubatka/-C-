@@ -1,0 +1,16 @@
+C:\Users\admin\Documents\СУБД\лаба 11-18\bin\Debug\Инвестирование.exe.config
+C:\Users\admin\Documents\СУБД\лаба 11-18\bin\Debug\Инвестирование.exe
+C:\Users\admin\Documents\СУБД\лаба 11-18\bin\Debug\Инвестирование.pdb
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба 11-18.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба_11_18.Properties.Resources.resources
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба 11-18.csproj.GenerateResource.cache
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба 11-18.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\Инвестирование.exe
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\Инвестирование.pdb
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба_11_18.MainForm.resources
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба_11_18.EditForm.resources
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба_11_18.Cen.resources
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба_11_18.Type.resources
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба_11_18.Del.resources
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба_11_18.Filter.resources
+C:\Users\admin\Documents\СУБД\лаба 11-18\obj\Debug\лаба_11_18.Filter2.resources

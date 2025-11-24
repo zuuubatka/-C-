@@ -1,0 +1,241 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ConsoleApp1</name>
+    </assembly>
+    <members>
+        <member name="T:ConsoleApp1.ICloneable">
+            <summary>
+            Интерфейс для клонирования объектов.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.ICloneable.Clone">
+            <summary>
+            Создает копию текущего объекта.
+            </summary>
+            <returns>Копия текущего объекта.</returns>
+        </member>
+        <member name="T:ConsoleApp1.R">
+            <summary>
+            Перечисление для типа распространения.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.R.бесплатное">
+            <summary>
+            Бесплатное распространение.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.R.платное">
+            <summary>
+            Платное распространение.
+            </summary>
+        </member>
+        <member name="T:ConsoleApp1.YN">
+            <summary>
+            Перечисление для ответа "да" или "нет".
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.YN.нет">
+            <summary>
+            Ответ "нет".
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.YN.да">
+            <summary>
+            Ответ "да".
+            </summary>
+        </member>
+        <member name="T:ConsoleApp1.PO">
+            <summary>
+            Базовый класс для программных объектов.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.PO.raz">
+            <summary>
+            Разработчик программного объекта.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.PO.year">
+            <summary>
+            Год выпуска программного объекта.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.PO.version">
+            <summary>
+            Версия программного объекта.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.PO.#ctor(System.String,System.Int32,System.Int32)">
+            <summary>
+            Конструктор класса PO.
+            </summary>
+            <param name="raz">Разработчик.</param>
+            <param name="year">Год выпуска.</param>
+            <param name="version">Версия.</param>
+        </member>
+        <member name="M:ConsoleApp1.PO.Clone">
+            <summary>
+            Создает копию текущего объекта.
+            </summary>
+            <returns>Копия текущего объекта.</returns>
+        </member>
+        <member name="T:ConsoleApp1.Colection">
+            <summary>
+            Класс для коллекции программных объектов.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.Colection.Add(ConsoleApp1.PO)">
+            <summary>
+            Добавляет программный объект в коллекцию.
+            </summary>
+            <param name="item">Программный объект.</param>
+        </member>
+        <member name="M:ConsoleApp1.Colection.Remove(System.Int32)">
+            <summary>
+            Удаляет программный объект из коллекции по индексу.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.Colection.Input">
+            <summary>
+            Ввод данных о программном объекте от пользователя.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.Colection.DisplayAll">
+            <summary>
+            Отображает все программные объекты в коллекции.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.Colection.DisplayOne(System.Int32)">
+            <summary>
+            Отображает один программный объект по индексу.
+            </summary>
+            <param name="num">Индекс отображаемого объекта.</param>
+        </member>
+        <member name="T:ConsoleApp1.OP">
+            <summary>
+            Класс для офисного пакета, наследующий от PO.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.OP.proc">
+            <summary>
+            Наличие текстового процессора.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.OP.tab">
+            <summary>
+            Наличие электронных таблиц.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.OP.prez">
+            <summary>
+            Наличие презентаций.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.OP.#ctor(System.String,System.Int32,System.Int32,ConsoleApp1.YN,ConsoleApp1.YN,ConsoleApp1.YN)">
+            <summary>
+            Конструктор класса OP.
+            </summary>
+            <param name="raz">Разработчик.</param>
+            <param name="year">Год выпуска.</param>
+            <param name="version">Версия.</param>
+            <param name="proc">Наличие текстового процессора.</param>
+            <param name="tab">Наличие электронных таблиц.</param>
+            <param name="prez">Наличие презентаций.</param>
+        </member>
+        <member name="M:ConsoleApp1.OP.DisplayOP">
+            <summary>
+            Отображает информацию об офисном пакете.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.OP.Clone">
+            <summary>
+            Создает копию текущего объекта.
+            </summary>
+            <returns>Копия текущего объекта.</returns>
+        </member>
+        <member name="T:ConsoleApp1.NP">
+            <summary>
+            Класс для научного приложения, наследующий от PO.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.NP.obl">
+            <summary>
+            Область применения научного приложения.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.NP.par">
+            <summary>
+            Наличие поддержки параллельных вычислений.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.NP.raspr">
+            <summary>
+            Тип распространения.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.NP.#ctor(System.String,System.Int32,System.Int32,System.String,ConsoleApp1.YN,ConsoleApp1.R)">
+            <summary>
+            Конструктор класса NP
+            </summary>
+            <param name="raz">Разработчик</param>
+            <param name="year">Год выпуска</param>
+            <param name="version">Версия</param>
+            <param name="obl">Область применения.</param>
+            <param name="par">Наличие поддержки параллельных вычислений.</param>
+            <param name="raspr">Тип распространения.</param>
+        </member>
+        <member name="M:ConsoleApp1.NP.DisplayOP">
+            <summary>
+            Отображает информацию о научном приложении.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.NP.Clone">
+            <summary>
+            Создает копию текущего объекта.
+            </summary>
+            <returns>Копия текущего объекта.</returns>
+        </member>
+        <member name="T:ConsoleApp1.GP">
+            <summary>
+            Класс для игры, наследующий от PO.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.GP.genre">
+            <summary>
+            Жанр игры.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.GP.age">
+            <summary>
+            Возрастное ограничение.
+            </summary>
+        </member>
+        <member name="F:ConsoleApp1.GP.setr">
+            <summary>
+            Наличие сетевого режима.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.GP.#ctor(System.String,System.Int32,System.Int32,System.String,System.Int32,ConsoleApp1.YN)">
+            <summary>
+            Конструктор класса GP.
+            </summary>
+            <param name="raz">Разработчик.</param>
+            <param name="year">Год выпуска.</param>
+            <param name="version">Версия.</param>
+            <param name="genre">Жанр игры.</param>
+            <param name="age">Возрастное ограничение.</param>
+            <param name="setr">Наличие сетевого режима.</param>
+        </member>
+        <member name="M:ConsoleApp1.GP.DisplayOP">
+            <summary>
+            Отображает информацию об игре.
+            </summary>
+        </member>
+        <member name="M:ConsoleApp1.GP.Clone">
+            <summary>
+            Создает копию текущего объекта.
+            </summary>
+            <returns>Копия текущего объекта.</returns>
+        </member>
+    </members>
+</doc>

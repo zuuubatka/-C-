@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35995F94-5032-4959-9486-FC75C3DA11C2}|ConsoleApp1.csproj|C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\myapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35995F94-5032-4959-9486-FC75C3DA11C2}|ConsoleApp1.csproj|solutionrelative:myapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35995F94-5032-4959-9486-FC75C3DA11C2}|ConsoleApp1.csproj|c:\\users\\admin\\documents\\\u0443\u043F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\consoleapp1\\mydatabase1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35995F94-5032-4959-9486-FC75C3DA11C2}|ConsoleApp1.csproj|solutionrelative:mydatabase1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35995F94-5032-4959-9486-FC75C3DA11C2}|ConsoleApp1.csproj|C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\mydatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35995F94-5032-4959-9486-FC75C3DA11C2}|ConsoleApp1.csproj|solutionrelative:mydatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35995F94-5032-4959-9486-FC75C3DA11C2}|ConsoleApp1.csproj|C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35995F94-5032-4959-9486-FC75C3DA11C2}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyDataBase1.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\MyDataBase1.cs",
+              "RelativeDocumentMoniker": "MyDataBase1.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\MyDataBase1.cs",
+              "RelativeToolTip": "MyDataBase1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T05:15:47.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyApplication.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\MyApplication.cs",
+              "RelativeDocumentMoniker": "MyApplication.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\MyApplication.cs",
+              "RelativeToolTip": "MyApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T09:59:55.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyDataBase.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\MyDataBase.cs",
+              "RelativeDocumentMoniker": "MyDataBase.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\MyDataBase.cs",
+              "RelativeToolTip": "MyDataBase.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAwwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T09:54:00.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\\u0423\u041F \u043F\u043E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044E\\31 \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T09:51:41.479Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

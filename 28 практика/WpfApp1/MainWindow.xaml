@@ -1,0 +1,21 @@
+﻿<Window x:Class="InkCanvasExample.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ink="clr-namespace:System.Windows.Ink;assembly=PresentationCore"
+        Title="InkCanvas Example" Height="450" Width="800">
+    <Grid>
+        <InkCanvas Name="inkCanvas" Background="White" />
+        <StackPanel Orientation="Vertical" VerticalAlignment="Top">
+            <Button Content="Сохранить" Click="SaveButton_Click" />
+            <Button Content="Загрузить" Click="LoadButton_Click" />
+            <Label Content="Выбрать цвет:" />
+            <ComboBox x:Name="colorPicker" SelectionChanged="ColorPicker_SelectionChanged">
+                <ComboBoxItem Content="Красный" Tag="Red" />
+                <ComboBoxItem Content="Зеленый" Tag="Green" />
+                <ComboBoxItem Content="Синий" Tag="Blue" />
+                <ComboBoxItem Content="Черный" Tag="Black" />
+                <ComboBoxItem Content="Желтый" Tag="Yellow" />
+            </ComboBox>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,7 @@
+C:\Users\admin\Documents\УП по программированию\5 практика\5\bin\Debug\5.exe.config
+C:\Users\admin\Documents\УП по программированию\5 практика\5\bin\Debug\5.exe
+C:\Users\admin\Documents\УП по программированию\5 практика\5\bin\Debug\5.pdb
+C:\Users\admin\Documents\УП по программированию\5 практика\5\obj\Debug\5.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\УП по программированию\5 практика\5\obj\Debug\5.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\УП по программированию\5 практика\5\obj\Debug\5.exe
+C:\Users\admin\Documents\УП по программированию\5 практика\5\obj\Debug\5.pdb

@@ -1,0 +1,32 @@
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\grapf.dll
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\grapf.pdb
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\Microsoft.Build.Framework.dll
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\Microsoft.Build.Utilities.Core.dll
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\RGiesecke.DllExport.Metadata.dll
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\System.Collections.Immutable.dll
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\Microsoft.Build.Framework.pdb
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\Microsoft.Build.Framework.xml
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\Microsoft.Build.Utilities.Core.pdb
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\Microsoft.Build.Utilities.Core.xml
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\bin\Debug\System.Collections.Immutable.xml
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\obj\Debug\grapf.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\obj\Debug\grapf.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\obj\Debug\grapf.csproj.Up2Date
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\obj\Debug\grapf.dll
+C:\Users\admin\Documents\УП по программированию\18 практика\grapf\obj\Debug\grapf.pdb
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\grapf.dll
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\grapf.pdb
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\Microsoft.Build.Framework.dll
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\Microsoft.Build.Utilities.Core.dll
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\RGiesecke.DllExport.Metadata.dll
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\System.Collections.Immutable.dll
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\Microsoft.Build.Framework.pdb
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\Microsoft.Build.Framework.xml
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\Microsoft.Build.Utilities.Core.pdb
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\Microsoft.Build.Utilities.Core.xml
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\bin\Debug\System.Collections.Immutable.xml
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\obj\Debug\grapf.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\obj\Debug\grapf.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\obj\Debug\grapf.csproj.Up2Date
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\obj\Debug\grapf.dll
+C:\Users\admin\Documents\УП по программированию\18 практика (не сделана)\grapf\obj\Debug\grapf.pdb
